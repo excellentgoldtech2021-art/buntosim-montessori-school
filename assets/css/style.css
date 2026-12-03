@@ -1298,3 +1298,130 @@ body:has(.home-slideshow-band) .nav-links a:not(.nav-cta).active { color:#15414b
 .site-footer .footer-grid > div:nth-child(3) .footer-links { padding:15px 17px;border:1px solid rgba(220,233,216,.22);border-radius:16px;background:rgba(220,233,216,.08);box-shadow:0 8px 20px rgba(0,0,0,.1); }
 .contact-grid .grid-2 > .card { border:1px solid #d7e4d9;background:linear-gradient(145deg,#fff,#f3f8f1);box-shadow:0 12px 28px rgba(15,56,71,.1); }
 @media(max-width:720px) { .interior-hero-card .hero-actions { width:100%;padding:14px; } .interior-hero-card .hero-actions .btn { width:100%;justify-content:center; } .owner-dm-card { padding:12px 11px;gap:8px; } }
+
+/* Final responsive pass for the supplied school details and photo heroes. */
+.home-slideshow-band .slideshow { height:clamp(420px,54vw,660px);min-height:0; }
+.interior-hero.page-hero { height:clamp(460px,52vw,680px);min-height:0;padding:clamp(44px,7vw,92px) 0 88px; }
+.interior-hero-card h1 { font-size:clamp(2.8rem,6.6vw,6rem); }
+.interior-hero-card p { font-size:clamp(1.05rem,1.8vw,1.45rem); }
+@media(max-width:720px) {
+ .home-slideshow-band .slideshow { height:clamp(500px,72svh,700px);min-height:500px;max-height:none; }
+ .home-slideshow-band .slide-copy { top:47%;left:22px;right:22px;transform:translateY(-50%); }
+ .home-slideshow-band .slide-copy h2 { font-size:clamp(2.3rem,10.5vw,3.8rem);line-height:1.04; }
+ .home-slideshow-band .slide-copy p { font-size:clamp(.9rem,4vw,1.08rem);line-height:1.5; }
+ .home-slideshow-band .slide-copy .btn { white-space:normal;text-align:center; }
+ .interior-hero.page-hero { height:clamp(500px,72svh,760px);min-height:0;max-height:none;padding:56px 0 100px;background-position:center; }
+ .interior-hero-card h1 { font-size:clamp(2.35rem,10vw,4.25rem);overflow-wrap:anywhere; }
+ .interior-hero-card p { font-size:clamp(.98rem,4.3vw,1.2rem); }
+ .home-brandbar .brand-name { font-size:clamp(.84rem,4.35vw,1.35rem); }
+ .home-brandbar .brand-logo { width:68px;height:68px;flex-basis:68px; }
+ .hero-stats { grid-template-columns:repeat(1,minmax(0,1fr)); }
+}
+
+/* Mobile fit-and-finish: prevent long identity text from widening the page. */
+html,body { max-width:100%;overflow-x:hidden; }
+.home-brandbar { width:100%; }
+.home-brandbar .brand { width:100%;min-width:0; }
+.home-brandbar .brand-text { min-width:0;flex:1; }
+.home-brandbar .brand-name { max-width:100%; }
+@media(max-width:720px) {
+ .home-brandbar { min-height:106px;padding:10px 14px; }
+ .home-brandbar .brand { gap:10px; }
+ .home-brandbar .brand-logo { width:62px;height:62px;flex:0 0 62px; }
+ .home-brandbar .brand-name { white-space:nowrap;font-size:clamp(.82rem,4.2vw,1.16rem);letter-spacing:-.045em; }
+ .home-brandbar .brand-sub { display:block;white-space:normal;max-width:100%;font-size:clamp(.56rem,2.5vw,.72rem);line-height:1.25;letter-spacing:.075em;margin-top:5px;overflow-wrap:anywhere; }
+ /* Keep school photography as a banner rather than a full-screen panel. */
+ .home-slideshow-band .slideshow { height:clamp(370px,54svh,510px);min-height:370px;max-height:510px; }
+ .home-slideshow-band .slide-copy { top:45%;left:20px;right:20px;max-width:none; }
+ .home-slideshow-band .slide-kicker { font-size:.68rem;letter-spacing:.12em;margin-bottom:12px; }
+ .home-slideshow-band .slide-copy h2 { font-size:clamp(2rem,8.5vw,3rem);line-height:1.05;margin-bottom:12px; }
+ .home-slideshow-band .slide-copy p { font-size:.88rem;line-height:1.4;margin-bottom:17px; }
+ .home-slideshow-band .slide-copy .btn { min-height:50px;padding:12px 16px;font-size:.91rem; }
+ .home-slideshow-band .slide-prev,.home-slideshow-band .slide-next { bottom:10px;width:34px;height:34px; }
+ .home-slideshow-band .slide-dots { bottom:20px; }
+ /* Inner-page hero banners fit the screen width and use a restrained height. */
+ .interior-hero.page-hero { width:100%;height:auto;min-height:0;max-height:none;padding:38px 0 52px;background-position:center;background-size:cover; }
+ .interior-hero .container { width:100%;max-width:100%;padding-left:18px;padding-right:18px; }
+ .interior-hero-card { width:100%;max-width:100%;padding:20px 16px;border-radius:18px;background:rgba(8,35,44,.66); }
+ .interior-hero-card .eyebrow { white-space:normal;font-size:.68rem;letter-spacing:.11em;line-height:1.4; }
+ .interior-hero-card h1 { width:100%;max-width:100%;font-size:clamp(2rem,8.8vw,3.2rem);line-height:1.04;letter-spacing:-.035em;overflow-wrap:break-word; }
+ .interior-hero-card p { width:100%;max-width:100%;font-size:.94rem;line-height:1.45;margin-bottom:16px; }
+ .interior-hero-card .hero-actions { width:100%;max-width:100%;padding:11px;gap:9px; }
+ .interior-hero-card .hero-actions .btn { width:100%;min-height:50px;padding:12px 14px;font-size:.92rem; }
+ .interior-secondary-link { font-size:.9rem; }
+}
+@media(max-width:380px) {
+ .home-brandbar .brand-logo { width:56px;height:56px;flex-basis:56px; }
+ .home-brandbar .brand-name { font-size:.82rem; }
+ .home-brandbar .brand-sub { font-size:.52rem;letter-spacing:.04em; }
+ .interior-hero-card h1 { font-size:2rem; }
+ .interior-nav .nav-phone-card small { display:none; }
+ .interior-nav .nav-phone-card strong { font-size:.9rem; }
+}
+
+/* Two phone numbers as matching WhatsApp action cards. */
+.footer-phone-list { display:flex;flex-direction:column;gap:10px; }
+.site-footer .footer-links .footer-phone-card { display:flex;width:100%;max-width:290px;align-items:center;gap:11px;margin:0;padding:11px 13px;border:1px solid rgba(190,220,195,.34);border-radius:15px;background:linear-gradient(135deg,rgba(220,233,216,.13),rgba(220,233,216,.05));color:#c5dfc7!important;box-shadow:0 6px 16px rgba(0,0,0,.12); }
+.site-footer .footer-phone-card .phone-icon { width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:50%;background:#dce9d8;color:#1e7547; }
+.site-footer .footer-phone-card small,.site-footer .footer-phone-card strong { display:block;line-height:1.3; }
+.site-footer .footer-phone-card small { color:#dce9d8;font-size:.68rem; }
+.site-footer .footer-phone-card strong { color:#c5dfc7;font-size:.95rem;white-space:nowrap; }
+.site-footer .footer-phone-card .dm-arrow { margin-left:auto;color:#dce9d8; }
+.site-footer .footer-phone-card:hover { border-color:#dce9d8;background:rgba(220,233,216,.18);transform:translateY(-2px); }
+.contact-phone-stack { display:grid;gap:10px;margin-top:14px; }
+.contact-phone-stack .owner-dm-card { width:100%; }
+.contact-phone-stack .owner-dm-card strong { color:#1f7046; }
+@media(max-width:720px) {
+ .site-footer .footer-links .footer-phone-card { max-width:100%; }
+ .site-footer .footer-phone-card strong { font-size:.9rem; }
+ .contact-phone-stack .owner-dm-card strong { font-size:.92rem; }
+}
+
+/* Readability pass: increase paragraph copy consistently across every page. */
+body { font-size:17px; }
+p { font-size:1.08rem;line-height:1.8; }
+.card p,.program-body p,.footer-grid p { font-size:1.02rem;line-height:1.75; }
+.hero-lead,.section-header p,.page-hero p,.interior-hero-card p { font-size:1.15rem;line-height:1.8; }
+.footer-links { font-size:1rem;line-height:1.7; }
+.check-list { font-size:1.02rem;line-height:1.75; }
+@media(max-width:720px) {
+ body { font-size:16px; }
+ p,.card p,.program-body p,.footer-grid p,.check-list { font-size:1rem;line-height:1.75; }
+ .hero-lead,.section-header p,.page-hero p,.interior-hero-card p { font-size:1.02rem;line-height:1.7; }
+ .footer-links { font-size:.98rem;line-height:1.7; }
+}
+
+/* Site-wide premium interaction polish. */
+:root { --motion-ease:cubic-bezier(.2,.75,.2,1); }
+.reveal { opacity:0;transform:translate3d(0,18px,0);transition:opacity .62s var(--motion-ease),transform .62s var(--motion-ease);will-change:opacity,transform; }
+.reveal.in-view { opacity:1;transform:translate3d(0,0,0); }
+.card.reveal.in-view:hover,.program-card.reveal.in-view:hover,.gallery-item.reveal.in-view:hover { transform:translateY(-7px); }
+.card,.program-card,.gallery-item,.hero-card,.owner-dm-card,.footer-phone-card { transition:transform .32s var(--motion-ease),box-shadow .32s var(--motion-ease),border-color .32s var(--motion-ease),background-color .32s var(--motion-ease); }
+.card:not(.contact-grid .card):hover { border-color:#c1d7c5;box-shadow:0 18px 40px rgba(12,53,42,.14); }
+.card h3,.program-card h3,.section-header h2 { transition:color .25s ease; }
+.card:hover h3,.program-card:hover h3 { color:#1e7547; }
+.card-icon { transition:transform .35s var(--motion-ease),box-shadow .35s var(--motion-ease),background .35s ease; }
+.card:hover .card-icon { transform:translateY(-4px) rotate(-5deg) scale(1.07);box-shadow:0 10px 22px rgba(30,122,68,.18); }
+img { transition:filter .4s ease; }
+.gallery-item:hover img,.program-card:hover img,.hero-card:hover img { filter:saturate(1.08) contrast(1.02); }
+.brand-logo { transform-origin:center; }
+.brand:hover .brand-logo { filter:drop-shadow(0 7px 8px rgba(15,56,71,.2)); }
+a:not(.btn):not(.nav-phone-card):not(.owner-dm-card):not(.footer-phone-card):not(.brand) { text-decoration-thickness:1px;text-underline-offset:4px;transition:color .2s ease,text-decoration-color .2s ease; }
+button,.btn,.nav-phone-card,.owner-dm-card,.whatsapp-float,.slide-control,.filter-btn,.slide-dot { -webkit-tap-highlight-color:transparent; }
+button:active,.btn:active,.nav-phone-card:active,.owner-dm-card:active,.footer-phone-card:active { transform:scale(.98); }
+:focus-visible { outline:3px solid #f2c75e!important;outline-offset:4px; }
+.site-header,.home-brandbar,.topbar { transition:box-shadow .3s ease,background-color .3s ease; }
+.site-header:hover { box-shadow:0 8px 22px rgba(9,37,48,.08); }
+.section-header h2:hover,.hero h1:hover { text-shadow:0 8px 24px rgba(15,56,71,.08); }
+.program-img,.gallery-item { overflow:hidden; }
+.slide-copy .btn { transition:transform .25s var(--motion-ease),box-shadow .25s var(--motion-ease),background .25s ease; }
+.slide-copy .btn:hover { transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.22); }
+.filter-btn.active { box-shadow:0 6px 16px rgba(30,122,68,.16);transform:translateY(-1px); }
+.whatsapp-float:hover { animation-play-state:paused; }
+@media(hover:none) {
+ .card:active,.program-card:active,.gallery-item:active { transform:scale(.99); }
+}
+@media(prefers-reduced-motion:reduce) {
+ .reveal,.reveal.in-view { opacity:1;transform:none;transition:none;will-change:auto; }
+ *,*::before,*::after { scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important; }
+}

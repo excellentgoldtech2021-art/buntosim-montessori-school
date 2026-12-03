@@ -36,8 +36,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Reveal content as it enters the viewport, with a no-observer fallback.
-  const revealTargets = document.querySelectorAll('.section-header,.card,.program-card,.gallery-item,.hero-grid > div,.contact-grid > div');
-  revealTargets.forEach((el, i) => { el.classList.add('reveal'); el.style.transitionDelay = `${Math.min(i % 4, 3) * 70}ms`; });
+  const revealSelector = '.section-header,.card,.program-card,.gallery-item,.hero-grid > div,.contact-grid > div,.section h2,.section h3,.section h4,.section p,.section li,.page-hero h1,.page-hero p,.hero h1,.hero-lead,.hero-actions,.hero-stats,.cta-banner h2,.cta-banner p,.footer-grid > div';
+  const revealTargets = [...new Set(document.querySelectorAll(revealSelector))].filter(el => !el.closest('.slide') && !el.closest('.nav-links'));
+  revealTargets.forEach((el, i) => { el.classList.add('reveal'); el.style.transitionDelay = `${Math.min(i % 5, 4) * 55}ms`; });
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       if (entry.isIntersecting) { entry.target.classList.add('in-view'); observer.unobserve(entry.target); }
