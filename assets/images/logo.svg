@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Buntosim Montessori School crest</title>
+  <desc id="desc">A refined school crest with an open book, rising sun and laurel branches.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#164e63"/><stop offset="1" stop-color="#092530"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe18a"/><stop offset="1" stop-color="#d89a20"/></linearGradient>
+    <path id="topArc" d="M 34,120 A 86,86 0 0,1 206,120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="url(#navy)"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="120" cy="120" r="78" fill="#fffaf0" stroke="#dba633" stroke-width="2"/>
+  <text fill="#fff7df" font-family="Georgia,serif" font-size="17" font-weight="700" letter-spacing="2.1"><textPath href="#topArc" startOffset="50%" text-anchor="middle">BUNTOSIM</textPath></text>
+  <text x="120" y="220" text-anchor="middle" fill="#f6d77f" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">MONTESSORI SCHOOL</text>
+  <!-- Rising sun and rays -->
+  <path d="M88 106a32 32 0 0 1 64 0" fill="url(#gold)"/>
+  <g stroke="#d49b2f" stroke-width="3" stroke-linecap="round"><path d="M120 64v9M91 75l6 7M149 75l-6 7M78 99l9 2M162 99l-9 2"/></g>
+  <!-- Open book -->
+  <path d="M65 111q27-10 55 7 28-17 55-7v42q-29-9-55 8-26-17-55-8z" fill="#fff" stroke="#164e63" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 118v43M75 120q20-4 35 4M165 120q-20-4-35 4" fill="none" stroke="#7ba18b" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Laurel leaves -->
+  <g fill="none" stroke="#dba633" stroke-width="3" stroke-linecap="round"><path d="M47 157q-9-24-5-44M193 157q9-24 5-44"/><path d="M44 132q-12-3-13-14 11 0 13 14M45 143q-13 0-17-10 11-3 17 10M49 119q-10-6-8-17 10 4 8 17M196 132q12-3 13-14-11 0-13 14M195 143q13 0 17-10-11-3-17 10M191 119q10-6 8-17-10 4-8 17"/></g>
+  <path d="M46 171q74 32 148 0" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M108 177l12-7 12 7-12 8z" fill="#c81e2b" stroke="#fff2c4" stroke-width="1.5"/>
+</svg>
