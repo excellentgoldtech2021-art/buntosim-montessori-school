@@ -1,31 +1,31 @@
 /* ==========================================================================
-   Buntosim Montessori School — Brand Stylesheet
+   T & K Legacy Academy — Brand Stylesheet
    Palette inspired by the school's campus, uniforms & crest:
-   - Deep Campus Teal: #0F3847
-   - Emerald Green:    #1E7A44
-   - Uniform Lime:     #7BC143
-   - Montessori Gold:  #F4B41A
-   - Crimson Accent:   #C81E2B
+   - Chocolate Brown:  #4A2E22
+   - Dark Brown:       #3E2723
+   - Bronze Gold:      #C9A15A
+   - Warm Gold:        #B08D57
+   - Cream:            #F5F0E6
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-  --teal-900: #092530;
-  --teal-800: #0F3847;
-  --teal-700: #164E63;
-  --green-700: #166534;
-  --green-600: #1E7A44;
-  --lime-500: #7BC143;
-  --gold-500: #F4B41A;
-  --gold-100: #FEF5D9;
-  --crimson-600: #C81E2B;
-  --bg-cream: #FAFBF9;
-  --bg-mint: #F1F7F3;
+  --teal-900: #3E2723;
+  --teal-800: #4A2E22;
+  --teal-700: #5D4037;
+  --green-700: #3E2723;
+  --green-600: #4A2E22;
+  --lime-500: #B08D57;
+  --gold-500: #C9A15A;
+  --gold-100: #F5F0E6;
+  --crimson-600: #A67C52;
+  --bg-cream: #FBF8F2;
+  --bg-mint: #F5F0E6;
   --surface: #FFFFFF;
-  --text-main: #18272E;
-  --text-muted: #52646D;
-  --border: #E2EAE6;
+  --text-main: #3E2723;
+  --text-muted: #6E5C50;
+  --border: #E5D8C5;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
@@ -1087,7 +1087,7 @@ body:has(.home-slideshow-band) .nav-phone-card strong { font-size:1.08rem; }
   body:has(.home-slideshow-band) .nav-links { order:1;left:0;right:auto;width:min(86vw,360px);top:70px; }
 }
 
-/* Sage feature section for the Montessori statement and home introduction. */
+/* Sage feature section for the school motto statement and home introduction. */
 .hero { background:linear-gradient(135deg,#e2ecdf 0%,#d4e3d1 48%,#edf2e8 100%); }
 .hero-grid { max-width:1050px;grid-template-columns:1fr;gap:0; }
 .hero-grid > div { max-width:850px;margin:0 auto;text-align:center; }
@@ -1425,3 +1425,64 @@ button:active,.btn:active,.nav-phone-card:active,.owner-dm-card:active,.footer-p
  .reveal,.reveal.in-view { opacity:1;transform:none;transition:none;will-change:auto; }
  *,*::before,*::after { scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important; }
 }
+
+/* Uploaded T & K crest logo, shown as a soft-edged badge on all backgrounds. */
+.brand-logo { object-fit:contain; border-radius:0; background:transparent; padding:0; }
+
+
+/* T & K crest palette: chocolate brown, bronze gold, and warm ivory. */
+.home-brandbar,body:has(.home-slideshow-band) .home-brandbar { background:#F5F0E6; }
+.home-brandbar .brand-name,body:has(.home-slideshow-band) .home-brandbar .brand-name { color:#4A2E22; }
+.home-brandbar .brand-sub,body:has(.home-slideshow-band) .home-brandbar .brand-sub { color:#8B6A37; }
+body:has(.home-slideshow-band) .site-header,.interior-nav { background:#4A2E22;border-color:#3E2723; }
+body:has(.home-slideshow-band) .mobile-toggle,.interior-nav .mobile-toggle,.mobile-toggle { color:#4A2E22;background:#F5F0E6;border-color:#C9A15A; }
+body:has(.home-slideshow-band) .nav-phone-card,.interior-nav .nav-phone-card { background:#FBF8F2;border-color:#C9A15A; }
+body:has(.home-slideshow-band) .nav-phone-card .phone-icon,.interior-nav .nav-phone-card .phone-icon { color:#4A2E22;background:#F5F0E6; }
+body:has(.home-slideshow-band) .nav-phone-card strong,.interior-nav .nav-phone-card strong { color:#4A2E22; }
+body:has(.home-slideshow-band) .nav-links,.interior-nav .nav-links { background:#F5F0E6;border-color:#C9A15A; }
+body:has(.home-slideshow-band) .nav-links a:not(.nav-cta),.interior-nav .nav-links a:not(.nav-cta) { color:#4A2E22; }
+body:has(.home-slideshow-band) .nav-links a:not(.nav-cta):hover,
+body:has(.home-slideshow-band) .nav-links a:not(.nav-cta).active,
+.interior-nav .nav-links a:not(.nav-cta):hover,.interior-nav .nav-links a:not(.nav-cta).active { color:#3E2723;background:#E8D5B1; }
+.nav-links a.nav-cta,.nav-links a.nav-cta:hover { color:#3E2723!important;background:#C9A15A!important;border-color:#B08D57!important; }
+@media(max-width:720px) {
+ .nav-links,.interior-nav .nav-links { background:#F5F0E6;border-color:#C9A15A; }
+ .nav-links a,.interior-nav .nav-links a:not(.nav-cta) { background:#4A2E22;color:#F5F0E6;border-color:#C9A15A; }
+ .nav-links a:hover,.nav-links a.active,.interior-nav .nav-links a:not(.nav-cta):hover,.interior-nav .nav-links a:not(.nav-cta).active { background:#3E2723;color:#F5F0E6;border-color:#D9B77A; }
+ .nav-links a.nav-cta,.interior-nav .nav-links a.nav-cta { background:#C9A15A!important;color:#3E2723!important;border-color:#B08D57; }
+ .nav-links a.nav-cta:hover,.interior-nav .nav-links a.nav-cta:hover { background:#D9B382!important;color:#3E2723!important; }
+}
+.hero { background:linear-gradient(135deg,#F5F0E6 0%,#EEE3D0 52%,#FBF8F2 100%); }
+.section-mint { background:#F5F0E6; }
+.hero-statement-card { background:linear-gradient(135deg,#FFFCF6,#F5F0E6);border-color:rgba(176,141,87,.32); }
+.statement-mark { background:#4A2E22;color:#F5F0E6;box-shadow:0 5px 12px rgba(74,46,34,.2); }
+.statement-label { color:#4A2E22; }
+.statement-rule { background:#C9A15A; }
+.home-slideshow-band .slide-kicker { color:#E5C27A; }
+.slide-control { background:rgba(62,39,35,.78); }
+.slide-control:hover { background:#C9A15A;color:#3E2723; }
+.slide-dot.active { background:#C9A15A; }
+.interior-hero-card .eyebrow { background:rgba(201,161,90,.2);color:#F5E7C7; }
+.interior-hero-card .eyebrow-dot { background:#C9A15A; }
+.interior-secondary-link:hover { color:#E5C27A;border-color:#E5C27A; }
+.btn-primary,.cta-banner { background:#4A2E22; }
+.btn-gold { background:linear-gradient(135deg,#D9B382,#B08D57)!important;color:#3E2723!important;border:1px solid #A67C52!important;box-shadow:0 10px 24px rgba(74,46,34,.2),inset 0 1px 0 rgba(255,255,255,.45)!important; }
+.btn-gold:hover { background:linear-gradient(135deg,#E2C294,#C9A15A)!important;color:#3E2723!important; }
+.btn-outline { color:#4A2E22;border-color:#8B6A37; }
+.site-footer { background:#3E2723; }
+.footer-links a:hover,.site-footer .footer-links a[href*="wa.me"] { color:#E5C27A!important; }
+.site-footer .footer-grid > div:first-child .footer-location { color:#D9B382!important; }
+.site-footer .footer-phone-card { border-color:rgba(217,179,130,.4); }
+.site-footer .footer-phone-card .phone-icon { background:#D9B382;color:#3E2723; }
+.site-footer .footer-phone-card small,.site-footer .footer-phone-card .dm-arrow { color:#E5C27A; }
+.site-footer .footer-phone-card strong { color:#F5F0E6; }
+.owner-dm-card,.contact-grid .grid-2 > .card { border-color:#E5D8C5;background:linear-gradient(145deg,#FFFCF6,#F5F0E6); }
+.owner-dm-card .phone-icon { background:#E8D5B1;color:#4A2E22; }
+.owner-dm-card strong,.contact-phone-stack .owner-dm-card strong { color:#4A2E22; }
+.dm-arrow { color:#8B6A37; }
+.school-map { border-color:#C9A15A; }
+#admission-form input:focus,#admission-form select:focus,#admission-form textarea:focus { border-color:#B08D57!important;box-shadow:0 0 0 4px rgba(201,161,90,.18),0 6px 16px rgba(74,46,34,.1); }
+.filter-btn.active,.filter-btn:hover { background:#4A2E22;color:#F5F0E6;border-color:#4A2E22; }
+.card:hover,.program-card:hover { border-color:#C9A15A; }
+.card:hover h3,.program-card:hover h3 { color:#8B6A37; }
+:focus-visible { outline-color:#C9A15A!important; }

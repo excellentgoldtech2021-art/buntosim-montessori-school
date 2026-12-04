@@ -113,8 +113,8 @@ document.addEventListener('DOMContentLoaded', () => {
     inquiryForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const parentName = document.getElementById('parent-name')?.value.trim() || 'Parent';
-      const childAge = document.getElementById('program-select')?.value || 'Montessori Program';
-      formAlert.innerHTML = `<strong>Thank you, ${parentName}!</strong> Your inquiry for <em>${childAge}</em> has been received. Our admissions desk will reach out shortly, or you can call us directly on <a href="tel:08039404632" style="text-decoration:underline;font-weight:700;">0803 940 4632</a>.`;
+      const childAge = document.getElementById('program-select')?.value || 'School level';
+      formAlert.innerHTML = `<strong>Thank you, ${parentName}!</strong> Your inquiry for <em>${childAge}</em> has been received. Please message us on WhatsApp to continue your inquiry: <a href="https://wa.me/2349130655944" style="text-decoration:underline;font-weight:700;">0913 065 5944</a>.`;
       formAlert.style.display = 'block';
       inquiryForm.reset();
     });

@@ -1,11 +1,11 @@
-# Buntosim Montessori School — Hosting
+# T & K Legacy Academy — Hosting
 
 This is a static website. It needs no Node, PHP, database, build command, or server-side framework.
 
 ## cPanel shared hosting
 
 1. Open **File Manager** and enter the domain's document root, usually `public_html/`.
-2. Upload `buntosim-school-hosting.zip` and extract it there. The files should sit directly in the document root: `index.html`, `about.html`, `programs.html`, `contact.html`, `.htaccess`, `netlify.toml`, and `assets/`.
+2. Upload `t-and-k-legacy-academy-hosting.zip` and extract it there. The files should sit directly in the document root: `index.html`, `about.html`, `programs.html`, `contact.html`, `.htaccess`, `netlify.toml`, and `assets/`.
 3. If the domain uses a subfolder, extract into that subfolder instead. Keep the `assets/` folder beside the HTML files.
 4. Visit the domain and confirm all four pages and images load.
 
@@ -15,7 +15,7 @@ The included `.htaccess` enables `index.html` as the directory page, disables di
 
 ### Drag-and-drop
 
-1. Open Netlify's manual deploy flow and upload the extracted `buntosim-school-hosting.zip` contents (or drag the project folder `buntosim-montessori-school/`).
+1. Open Netlify's manual deploy flow and upload the extracted `t-and-k-legacy-academy-hosting.zip` contents (or drag the project folder).
 2. No build command is needed. The included `netlify.toml` publishes the project root.
 
 ### Git deployment
